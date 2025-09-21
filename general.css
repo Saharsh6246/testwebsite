@@ -1,0 +1,8 @@
+body {
+  background-color: #1a202c;
+  margin: 0;
+  /* Changed from fixed px padding to relative units */
+  padding: 2rem 3vw; 
+}
+
+

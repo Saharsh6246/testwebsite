@@ -1,0 +1,199 @@
+.main-section {
+  padding-top: 2.5rem; /* 40px -> 2.5rem */
+  display: flex;
+  gap: 2rem; /* Add space between left and right sections */
+}
+
+.left-section {
+  flex: 0.5;
+  display: flex;
+  flex-direction: column;
+}
+
+.intro-box {
+  flex: 0.4;
+  background-color: #232b38;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.803);
+  padding: 1.25rem 1.875rem; /* Added padding here */
+}
+
+.intro-title {
+  font-family: Audiowide, Arial;
+  font-size: 1.5rem; /* 23px -> 1.5rem */
+  flex: 0.1;
+  color: white;
+  text-shadow: 0px 0px 10px rgba(102, 252, 241, 0.5);
+  margin-bottom: 1rem; /* Added margin for spacing */
+}
+
+.intro-matter {
+  font-family: Orbitron, Arial;
+  font-size: 1rem; /* 16px -> 1rem */
+  flex: 0.9;
+  line-height: 1.5rem; /* 24px -> 1.5rem */
+  color: white;
+  text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.7);
+}
+
+.other-box {
+  padding-top: 2rem; /* 30px -> 2rem */
+  display: flex;
+  flex: 0.5;
+  justify-content: space-around;
+  gap: 2rem; /* Use gap for spacing instead of justify-content */
+}
+
+.intrests-box, .skills-box {
+  background-color: #232b38;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.803);
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* REMOVED fixed width and made it flexible */
+}
+
+.intrests-title, .skills-title {
+  flex: 0.1;
+  font-family: Audiowide, Arial;
+  color: white;
+  text-align: center;
+  padding-top: 1.25rem; /* 20px -> 1.25rem */
+  padding-bottom: 1rem; /* 15px -> 1rem */
+  font-size: 1.5rem; /* 23px -> 1.5rem */
+  text-shadow: 0px 0px 10px rgba(102, 252, 241, 0.5);
+}
+
+.intrests-buttons, .skills-buttons {
+  flex: 0.9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 1rem 1rem 1rem; /* Added padding */
+  gap: 1rem; /* Add space between buttons */
+}
+
+.intrests-buttons button, .skills-box button {
+  border-radius: 20px;
+  border: 3px solid #66fcf1;
+  font-family: Audiowide, Arial;
+  font-weight: 550;
+  display: inline-block;
+  color: #66fcf1;
+  background-color: #1f2336;
+  padding: 0.6rem 1rem; /* 10px -> 0.6rem */
+  box-shadow: 0px 0px 10px rgba(102, 252, 241, 0.55);
+  transition: color 0.3s, background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+  width: 90%; /* Make buttons take up most of the container width */
+}
+
+.intrests-buttons button:hover, .skills-buttons button:hover {
+  color: #1f2336;
+  background-color: #66fcf1;
+  transform: scale(1.05); /* Slightly reduced the hover effect */
+  box-shadow: 0px 0px 10px rgba(102, 252, 241, 1);
+  cursor: pointer;
+}
+
+.left-ending {
+  color: white;
+  text-align: center;
+  flex: 0.1;
+  padding-top: 2.5rem; /* 40px -> 2.5rem */
+  font-size: 1.125rem; /* 18px -> 1.125rem */
+}
+
+.passion {
+  color: #c77dff;
+  text-shadow: 0 0 6px rgba(199, 125, 255, 0.9);
+}
+
+.right-section {
+  flex: 0.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quote-section {
+  flex: 0.3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10px;
+}
+
+.main-quote {
+  font-family: Orbitron, Arial;
+  font-size: 1.875rem; /* 30px -> 1.875rem */
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.7);
+}
+
+.quote-author {
+  font-family: Dancing script, Arial;
+  color: rgba(255, 255, 255, 0.834);
+  font-size: 1.875rem; /* 30px -> 1.875rem */
+  padding-bottom: 10px;
+  text-align: center;
+  text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.55);
+}
+
+.quote-top, .quote-bottom {
+  height: 10px;
+  background-color: #66fcf1;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgba(102, 252, 241, 0.45);
+}
+
+.video-section {
+  display: flex;
+  flex: 0.7;
+  padding-bottom: 15px;
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* Make video section take full width of its container */
+}
+
+.video-section video {
+  border-radius: 20px;
+  max-width: 100%;
+  height: auto;
+}
+
+/**********************************/
+/* RESPONSIVE DESIGN - NEW STYLES */
+/**********************************/
+
+@media (max-width: 900px) {
+  .main-section {
+    flex-direction: column; /* Stacks the left and right sections vertically */
+    align-items: center;
+  }
+
+  .other-box {
+    flex-direction: column; /* Stacks the interests and skills boxes vertically */
+    align-items: center;
+  }
+
+  .intrests-box, .skills-box {
+    width: 100%; /* Make them take the full width of the left-section */
+  }
+
+  .left-section, .right-section {
+    flex: 1; /* Let them take up the full width */
+    width: 100%;
+  }
+
+  .right-section {
+    padding-top: 2rem; /* Add space on top when it stacks */
+  }
+}
+

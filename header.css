@@ -1,0 +1,9 @@
+.top-section {
+  font-family: Orbitron, Arial;
+  font-weight: bold;
+  /* Changed from fixed 40px to a fluid font size */
+  font-size: clamp(2rem, 5vw, 2.5rem); 
+  color: #66fcf1;
+  text-shadow: 0px 0px 10px #66fcf1;
+  text-align: center;
+}
